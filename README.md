@@ -6,11 +6,11 @@
 
 Entry for the make.fun bounty **The Funniest One-Line Note You'd Stick on a Bathroom Mirror**: one short note (1–140 characters) a person would stick on the mirror for a partner, kid, or housemate to find in the morning.
 
-> Morning, gorgeous. Yes, that toothpaste on your chin is from yesterday. Coffee's made, I love you, don't be late again x
+> Dave — I know it's you using my fancy shampoo. Bins are out, rent's due Friday, and annoyingly your hair's never looked better x
 
 ## Why it works
 
-It only makes sense on a mirror: the reader spots the toothpaste at the exact moment the note confirms it, and the "Yes," lands like the writer is answering their expression. The warmth is in the specifics rather than a slogan — coffee already made, an "I love you" tucked between the teasing, and a fond, familiar nudge about being late again.
+It reads like a real housemate sticky note, not a greeting card: a named accusation about the fancy shampoo, two bits of house admin (bins out, rent due Friday) crammed in the middle, and then the grudging compliment that undercuts the whole complaint. The warmth is in that last turn — the writer is annoyed, observant, and fond of Dave all at once, which is exactly how people who share a bathroom actually talk to each other.
 
 ## Run
 

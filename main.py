@@ -8,14 +8,16 @@ $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt).
 import os
 import sys
 
-# Sharpened after a read-aloud pass: "Yes," gives the note comic timing
-# (as if answering the look in the mirror), and dropping "please" keeps
-# the sign-off brisk and affectionate rather than nagging.
-_GREETING = "Morning, gorgeous."
-_OBSERVATION = "Yes, that toothpaste on your chin is from yesterday."
-_SIGN_OFF = "Coffee's made, I love you, don't be late again x"
+# A housemate note, not a partner one: an accusation, two bits of
+# house admin, then a compliment that undercuts the complaint.
+# Sharpened on a read-aloud pass: "fancy" gives Dave a motive worth
+# denying, the dash makes the opening feel dashed off on a sticky
+# note, and "hair's" keeps the grudging compliment brisk.
+_ACCUSATION = "Dave — I know it's you using my fancy shampoo."
+_ADMIN = "Bins are out, rent's due Friday,"
+_SIGN_OFF = "and annoyingly your hair's never looked better x"
 
-ENTRY = f"{_GREETING} {_OBSERVATION} {_SIGN_OFF}"
+ENTRY = f"{_ACCUSATION} {_ADMIN} {_SIGN_OFF}"
 
 MAX_CHARS = 140
 
